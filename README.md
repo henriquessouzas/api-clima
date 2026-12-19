@@ -5,6 +5,8 @@
 
 API REST que consulta o clima atual de Belo Horizonte na [Open-Meteo](https://open-meteo.com/), sem precisar de conta nem chave de API.
 
+![Resposta da rota /climaBH](docs/telas/clima.png)
+
 ## Como rodar
 
 Requer JDK 25.
